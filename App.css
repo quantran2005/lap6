@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: 'DM Sans', sans-serif;
+}
+
+button, input { font: inherit; }
+
+.auth-page {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 24px;
+}
+
+.login-card {
+    border: 1px solid;
+    border-radius: 8px;
+    max-width: 430px;
+    padding: 42px;
+    width: 100%;
+}
+
+.brand-mark {
+    align-items: center;
+    border-radius: 7px;
+    display: flex;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 21px;
+    font-weight: 700;
+    height: 42px;
+    justify-content: center;
+    margin-bottom: 28px;
+    width: 42px;
+}
+
+.eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 1.4px; margin: 0 0 9px; text-transform: uppercase; }
+h1 { font-family: 'Space Grotesk', sans-serif; font-size: 34px; letter-spacing: 0; margin: 0; }
+.subtitle { margin: 8px 0 32px; }
+form { display: grid; gap: 10px; }
+label { font-size: 13px; font-weight: 700; margin-top: 8px; }
+input { border: 1px solid; border-radius: 5px; outline: none; padding: 13px 14px; width: 100%; }
+button { border: 1px solid; border-radius: 5px; cursor: pointer; font-weight: 700; margin-top: 18px; padding: 14px; }
+button:disabled { cursor: wait; opacity: .65; }
+.error-message { font-size: 13px; margin: 8px 0 0; }
+
+.syllabus-page { margin: 0 auto; max-width: 1440px; padding: 0 28px 36px; }
+.portal-header { align-items: center; border-bottom: 1px solid; display: flex; gap: 24px; justify-content: space-between; margin: 0 -28px; min-height: 72px; padding: 14px 28px; }
+.portal-header h1 { font-size: 25px; margin: 0 0 0 -28px; text-align: left; }
+.user-actions { align-items: center; display: flex; gap: 18px; }
+.user-actions p { margin: 0; }
+.logout-button { background: #0d6efd; border-color: #0d6efd; color: #fff; margin-top: 0; }
+.syllabus-content { padding-top: 18px; }
+.syllabus-content h2 { font-family: 'Space Grotesk', sans-serif; font-size: 28px; margin: 0 0 32px; }
+.search-form { align-items: center; display: grid; gap: 10px 8px; grid-template-columns: auto 180px 320px 90px; justify-content: start; margin-bottom: 7px; }
+.search-form label { margin: 0; }
+.search-form select, .search-form input { min-height: 44px; padding: 10px 12px; }
+.search-form button { background: #0d6efd; border-color: #0d6efd; color: #fff; margin: 0; min-height: 44px; padding: 10px; }
+.result-count { margin: 0 0 7px; }
+.table-wrapper { overflow-x: auto; }
+table { border-collapse: collapse; min-width: 1040px; width: 100%; }
+th, td { border: 1px solid; padding: 13px 12px; text-align: left; vertical-align: top; }
+th { font-weight: 700; white-space: nowrap; }
+td:first-child { font-weight: 700; white-space: nowrap; }
+td:nth-child(4), td:nth-child(5) { text-align: center; white-space: nowrap; }
+.empty-state { text-align: center; }
+.back-button { background: #0d6efd; border-color: #0d6efd; color: #fff; margin: 0; }
+.subject-detail { border: 1px solid; margin: 34px auto 0; max-width: 700px; padding: 28px; }
+.subject-detail-toolbar { align-items: center; display: flex; gap: 24px; justify-content: space-between; margin-bottom: 28px; }
+.subject-detail-toolbar h2 { font-family: 'Space Grotesk', sans-serif; font-size: 26px; margin: 0; }
+.subject-actions { display: flex; gap: 10px; }
+.subject-actions button { background: #0d6efd; border-color: #0d6efd; color: #fff; margin: 0; min-width: 78px; padding: 10px 16px; }
+.subject-actions-bottom { justify-content: space-between; margin-top: 28px; }
+.subject-fields { display: grid; gap: 8px; grid-template-columns: 1fr; }
+.subject-fields label { margin: 8px 0 0; }
+.subject-fields input, .subject-fields textarea { min-height: 44px; padding: 10px 12px; }
+.subject-fields textarea { border: 1px solid; font: inherit; min-height: 100px; outline: none; resize: vertical; width: 100%; }
+.subject-fields input[readonly], .subject-fields textarea[readonly] { background: none; }
+.delete-button { text-decoration: none; }
+
+@media (max-width: 520px) {
+    .login-card { padding: 30px 24px; }
+    .portal-header, .user-actions { align-items: flex-start; display: block; }
+    .portal-header h1 { font-size: 22px; }
+    .user-actions p { margin-top: 18px; }
+    .logout-button { margin-top: 24px; }
+    .search-form { align-items: stretch; display: flex; flex-direction: column; }
+    .search-form button { margin-top: 8px; }
+    .subject-detail-toolbar { align-items: flex-start; display: block; }
+    .subject-actions { margin-top: 18px; }
+    .subject-fields { display: grid; }
+    .subject-fields label { display: block; margin: 14px 0 0; }
+}
